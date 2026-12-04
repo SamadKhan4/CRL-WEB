@@ -32,6 +32,8 @@ export function TrackResults({ shipment }) {
         <div className="space-y-[1.75vw] max-lg:space-y-5">
           <ShipmentSpecs
             specs={shipment.specifications}
+            podAvailable={shipment.podAvailable}
+            lrNumber={shipment.lrNumber}
           />
 
           <FleetTelematics

@@ -45,6 +45,7 @@ export function normalizeTracking(payload) {
 
   return {
     lrNumber: text(data.lrNumber),
+    podAvailable: data.podAvailable === true,
     status: text(data.status),
     statusLabel: text(data.statusLabel) || text(data.status),
     lrUploadEligible: data.lrUploadEligible === true,
@@ -52,8 +53,16 @@ export function normalizeTracking(payload) {
     destination: text(data.destination),
     currentLocation: text(data.currentLocation),
     bookingDate: text(data.bookingDate),
-    expectedDeliveryDate: text(data.expectedDeliveryDate),
 
+    transportMode: text(data.transportMode),
+    packageCount: Number.isFinite(data.packageCount) ? data.packageCount : null,
+    grossWeightKg: Number.isFinite(data.grossWeightKg) ? data.grossWeightKg : null,
+    chargeableWeightKg: Number.isFinite(data.chargeableWeightKg) ? data.chargeableWeightKg : null,
+    vehicleNumber: text(data.vehicleNumber),
+    vehicleType: text(data.vehicleType),
+    vehicleCapacityKg: Number.isFinite(data.vehicleCapacityKg) ? data.vehicleCapacityKg : null,
+    driverName: text(data.driverName),
+    sealNumber: text(data.sealNumber),
     trackingHistory: Array.isArray(data.trackingHistory)
       ? data.trackingHistory
           .filter((event) => event && text(event.status))
