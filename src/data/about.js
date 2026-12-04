@@ -160,3 +160,36 @@ export const ctaSection = {
 
   backgroundImage: imageCta,
 };
+
+export const clientsData = [
+  {
+    id: 1,
+    name: 'Delhivery',
+    logoFile: 'delhivery',
+    initials: 'D',
+  },
+  {
+    id: 2,
+    name: 'Shadowfax',
+    logoFile: 'shadowfax',
+    initials: 'S',
+  },
+  {
+    id: 3,
+    name: 'DP World',
+    logoFile: 'dp-world',
+    initials: 'dp-world',
+  },
+  {
+    id: 4,
+    name: 'Neeta Enterprises',
+    logoFile: 'neeta-ente',
+    initials: 'NE',
+  },
+  {
+    id: 5,
+    name: 'Yusen Logistics',
+    logoFile: 'yusen-logis',
+    initials: 'YL',
+  },
+];

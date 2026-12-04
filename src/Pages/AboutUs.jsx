@@ -11,6 +11,7 @@ import { StepTwo } from '../components/AboutUs/Steps/StepTwo';
 import { StepThree } from '../components/AboutUs/Steps/StepThree';
 import { WhatDrivesCRL } from '../components/AboutUs/WhatDrivesCRL';
 import { CTASection } from '../components/AboutUs/CTASection';
+import { OurClients } from '../components/AboutUs/OurClients';
 import { Footer } from '../components/Footer';
 
 
@@ -22,6 +23,7 @@ export function AboutUs() {
 
         <main id="main">
           <AboutUsHero />
+          <OurClients />
           <WhoWeAre />
           <CommitmentSection />
           <StepOne />
