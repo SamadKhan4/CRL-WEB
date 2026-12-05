@@ -7,7 +7,7 @@ import privacyImage from '../../assets/Services/WhatFLT.png';
 
 export function PrivacyPolicySection() {
   return (
-    <section className="w-full bg-[#F5F6F8] px-4 py-14 md:px-8 md:py-20">
+    <section className="w-full bg-[#F5F6F8] px-4 py-4 md:px-8 md:py-15">
       <div
         className="
           mx-auto grid w-full max-w-[1500px]
