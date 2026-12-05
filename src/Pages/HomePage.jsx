@@ -1,6 +1,7 @@
 import React from 'react';
 import { MotionConfig } from 'framer-motion';
 import { Header } from '../components/header/Header';
+
 import { Hero } from '../components/HomePage/hero/Hero';
 import { TrackingPanel } from '../components/HomePage/hero/TrackingPanel';
 import { TrustStrip } from '../components/HomePage/sections/TrustStrip';
@@ -28,6 +29,7 @@ export function HomePage({ showPlaceholders = true }) {
           <Hero />
           <TrackingPanel />
           <TrustStrip />
+         
           <PtlSection />
           <ServicesSection />
           {/* <NetworkSection /> */}
